@@ -5,107 +5,88 @@ import { MdCall, MdMessage } from "react-icons/md";
 
 const Footer = () => {
   return (
-    <div className="bg-gray-800 ">
-      <section className="max-w-[1200px] mx-auto text-white">
-        <div className=" grid md:grid-cols-3 py-5">
-          {/* first column */}
-          <div className=" py-8 px-4 ">
-            <h1 className="sm:text-3xl text-xl font-bold sm:text-left text-justify mb-3">
+    <div className="bg-gray-900">
+      <section className="max-w-[1200px] mx-auto text-white px-4">
+        <div className="grid md:grid-cols-3 py-8 gap-6">
+
+          {/* Column 1 - Newsletter */}
+          <div className="py-8 px-4">
+            <h1 className="text-2xl sm:text-3xl font-bold mb-3 text-center md:text-left">
               Be Ready To Grow
             </h1>
-            <p className="text-gray-400">
-              Get exclusive{" "}
-              <span className=" text-white font-bold "> best update</span>{" "}
-              straight to your inbox.{" "}
+            <p className="text-gray-400 text-center md:text-left">
+              Get exclusive <span className="text-white font-bold">best updates</span> straight to your inbox.
             </p>
-            <br />
-            <div className="flex items-center h-10">
+            <div className="flex mt-4 justify-center md:justify-start gap-2">
               <input
-                className="py-1 px-3 w-full h-[100%] inline-block focus:outline-none focus:border-sky-500 focus:ring-2 focus:ring-sky-500 bg-gray-800 border-gray-200 border-2 "
-                type="text"
+                className="py-2 px-3 w-full max-w-[250px] border-2 border-gray-700 rounded-md bg-gray-800 focus:outline-none focus:border-sky-500 focus:ring-2 focus:ring-sky-500 transition-all duration-300"
+                type="email"
                 placeholder="Email"
               />
-              <button className="bg-orange-500 hover:bg-orange-500/75 h-full inline-block py-2 px-6 text-white">
+              <button className="bg-orange-500 hover:bg-orange-500/75 px-6 text-white rounded-md transition-all duration-300 hover:scale-105">
                 Ok
               </button>
             </div>
           </div>
-          {/* Second column */}
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 col-span-2 md:pl-10 ">
-            <div className="">
-              <div className="py-8 px-4 ">
-                <h1 className="sm:text-xl text-xl font-bold sm:text-left text-justify mb-3">
-                  Important Links
-                </h1>
-                <ul className={`flex flex-col gap-3 `}>
-                  <li className="cursor-pointer">Home</li>
-                  <li className="cursor-pointer">About</li>
-                  <li className="cursor-pointer">Services</li>
-                  <li className="cursor-pointer">Login</li>
-                </ul>
+          {/* Column 2 - Quick Links */}
+          <div className="py-8 px-4 flex flex-col items-center md:items-start">
+            <h1 className="text-xl font-bold mb-4">Quick Links</h1>
+            <ul className="flex flex-col gap-3">
+              {["Home", "About", "Services", "Login"].map((link, idx) => (
+                <li
+                  key={idx}
+                  className="relative cursor-pointer group transition-all duration-300 hover:pl-3 hover:text-orange-500"
+                >
+                  <span className="absolute left-0 top-1/2 -translate-y-1/2 w-2 h-2 bg-orange-500 rounded-full scale-0 group-hover:scale-100 transition-transform duration-300"></span>
+                  {link}
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Column 3 - Contact Us */}
+          <div className="py-8 px-4 flex flex-col items-center md:items-start">
+            <h1 className="text-xl font-bold mb-4">Contact Us</h1>
+            <div className="flex flex-col gap-3 text-center md:text-left">
+              <div className="flex items-center gap-3 hover:text-orange-500 transition-colors duration-300 cursor-pointer">
+                <HiLocationMarker className="text-orange-500" />
+                <p>Noida, Uttar Pradesh</p>
               </div>
-            </div>
-            <div className="">
-              <div className="py-8 px-4 ">
-                <h1 className="sm:text-xl text-xl font-bold sm:text-left text-justify mb-3">
-                  Links
-                </h1>
-                <ul className="flex flex-col gap-3 ">
-                  <li className="cursor-pointer">Home</li>
-                  <li className="cursor-pointer">About</li>
-                  <li className="cursor-pointer">Services</li>
-                  <li className="cursor-pointer">Login</li>
-                </ul>
+              <div className="flex items-center gap-3 hover:text-orange-500 transition-colors duration-300 cursor-pointer">
+                <MdMessage className="text-orange-500" />
+                <p>abc@gmail.com</p>
               </div>
-            </div>
-            <div className="">
-              <div className="py-8 px-4 ">
-                <h1 className="sm:text-xl text-xl font-bold sm:text-left text-justify mb-3">
-                  Contact Us
-                </h1>
-                <div className="flex flex-col gap-3">
-                  <div className="flex items-center gap-3">
-                    <HiLocationMarker />
-                    <p>Noida, Uttar Pradesh</p>
-                  </div>
-                  <div className="flex items-center gap-3 mt-3">
-                    <MdMessage />
-                    <p>abc@gmail.com</p>
-                  </div>
-                  <div className="flex items-center gap-3 mt-3">
-                    <MdCall />
-                    <p>+91 123456789</p>
-                  </div>
-                </div>
+              <div className="flex items-center gap-3 hover:text-orange-500 transition-colors duration-300 cursor-pointer">
+                <MdCall className="text-orange-500" />
+                <p>+91 123456789</p>
               </div>
             </div>
           </div>
         </div>
-        <div className="hidden sm:block">
-          <div className="flex justify-between items-center text-center py-6 border-t-2 border-gray-300/40">
-            <span className="text-sm text-gray-400">
-              @copyright 2024 Travery || Dilshad
-            </span>
-            <div className="flex items-center justify-center gap-4 mb-4">
-              <a href="#">
-                <FaInstagram className="text-4xl" />
-              </a>
-              <a href="#">
-                <FaFacebook className="text-4xl" />
-              </a>
-              <a href="#">
-                <FaLinkedin className="text-4xl" />
-              </a>
-            </div>
 
-            <span className="text-sm text-gray-400 ">
-              <ul className="flex gap-3">
-                <li className="hover:text-white">Privacy Policy</li>
-                <li className="hover:text-white">Terms & Conditions</li>
-              </ul>
-            </span>
+        {/* Footer Bottom */}
+        <div className="flex flex-col sm:flex-row justify-between items-center gap-4 mt-8 pb-5 border-t-2 border-gray-700 pt-4">
+          <span className="text-sm text-gray-400 text-center sm:text-left">
+            © 2025 TCJ-SPACE || Jaybie
+          </span>
+
+          <div className="flex items-center gap-4">
+            <a href="#" className="hover:text-pink-500 transition-colors duration-300 scale-100 hover:scale-110">
+              <FaInstagram className="text-2xl" />
+            </a>
+            <a href="#" className="hover:text-blue-600 transition-colors duration-300 scale-100 hover:scale-110">
+              <FaFacebook className="text-2xl" />
+            </a>
+            <a href="#" className="hover:text-blue-500 transition-colors duration-300 scale-100 hover:scale-110">
+              <FaLinkedin className="text-2xl" />
+            </a>
           </div>
+
+          <ul className="flex gap-3 text-gray-400 text-sm">
+            <li className="hover:text-white cursor-pointer transition-colors duration-300">Privacy Policy</li>
+            <li className="hover:text-white cursor-pointer transition-colors duration-300">Terms & Conditions</li>
+          </ul>
         </div>
       </section>
     </div>

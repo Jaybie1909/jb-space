@@ -11,10 +11,7 @@ const Hero = () => {
               ORBIT THE EARTH
             </h1>
             <p data-aos="fade-up" data-aos-delay="300">
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam ea
-              dolorem eius accusamus beatae. Nulla quis beatae quo, possimus
-              tempora similique dignissimos repellat aperiam veniam culpa
-              consequatur repudiandae asperiores saepe.
+              Experience the breathtaking beauty of our planet from above. Orbit the Earth and witness endless horizons, glowing cities, and the serene dance of day and night like never before.
             </p>
             <button
               data-aos="fade-up"

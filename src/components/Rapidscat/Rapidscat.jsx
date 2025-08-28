@@ -30,12 +30,7 @@ const Rapidscat = () => {
                 Rapidscat
               </h1>
               <p data-aos="fade-up" data-aos-delay="700">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos
-                molestiae reprehenderit expedita corporis, non doloremque.
-                Consequatur consectetur quisquam qui sunt. Lorem ipsum dolor sit
-                amet consectetur adipisicing elit. Eos molestiae reprehenderit
-                expedita corporis, non doloremque. Consequatur consectetur
-                quisquam qui sunt.
+                At Rapidscat, we are committed to delivering fast, reliable, and innovative solutions. We strive to exceed expectations by combining expertise, efficiency, and creativity in every project we undertake.
               </p>
               <button
                 data-aos="fade-up"

@@ -13,7 +13,7 @@ const Rapidscat = () => {
                 data-aos-delay="300"
                 className="text-sky-800 uppercase"
               >
-                our mission
+                our vision
               </p>
               <h1
                 data-aos="fade-up"
@@ -23,12 +23,7 @@ const Rapidscat = () => {
                 Rapidscat
               </h1>
               <p data-aos="fade-up" data-aos-delay="700">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos
-                molestiae reprehenderit expedita corporis, non doloremque.
-                Consequatur consectetur quisquam qui sunt. Lorem ipsum dolor sit
-                amet consectetur adipisicing elit. Eos molestiae reprehenderit
-                expedita corporis, non doloremque. Consequatur consectetur
-                quisquam qui sunt.
+                To be a leading innovator in delivering fast, reliable, and impactful solutions worldwide. We envision a future where businesses of all sizes can harness cutting-edge technology effortlessly, achieving growth and efficiency beyond expectations.
               </p>
               <button
                 data-aos="fade-up"
